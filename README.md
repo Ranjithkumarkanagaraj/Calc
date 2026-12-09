@@ -1,5 +1,5 @@
 # Ex.06 Design of a Standard Calculator
-## Date:
+## Date:09.12.26
 
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
@@ -102,7 +102,7 @@ function Append(x) {
         var expr = document.getElementById("display").value;
         document.getElementById("display").value = eval(expr);
     }
-    
+
 ```
 ## OUTPUT:
 ![alt text](image.png)
