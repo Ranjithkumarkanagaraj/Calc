@@ -1,0 +1,14 @@
+.Calculator
+{
+    border: 2px solid black;
+    width: 220px;
+    padding: 12px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+button
+{
+    border: 1px solid black;
+    padding: 3;
+}
